@@ -2,7 +2,7 @@
 <html lang="en-GB"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Spot Kick — Penalty Shootout</title>
 <style>
-:root{color-scheme:dark;--ink:#f5f7fa;--muted:#b9c5c7;--lime:#dcff6d;--panel:#182526;--line:#344747}*{box-sizing:border-box}body{margin:0;background:#0b1617;color:var(--ink);font:16px/1.45 system-ui,sans-serif}main{width:min(720px,100%);margin:auto;padding:clamp(14px,3vw,36px)}.eyebrow{margin:0;color:var(--lime);letter-spacing:.18em;font-size:.75rem;font-weight:800}h1{margin:.14em 0;font-size:clamp(2.65rem,8vw,4.8rem);line-height:.94;letter-spacing:-.065em}.sub{color:var(--muted);margin:.65em 0 1.25em}.game{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}.scoreboard{padding:12px 14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between}.score{font-weight:800;letter-spacing:.02em;font-variant-numeric:tabular-nums}.small{color:var(--muted);font-size:.82rem}.shots{display:flex;gap:5px;list-style:none;margin:0;padding:0}.shots li{display:grid;place-items:center;border:1px solid #607374;border-radius:50%;width:23px;height:23px;font-size:.75rem;font-weight:800;color:var(--muted)}.shots .goal{color:#102012;background:var(--lime);border-color:var(--lime)}.shots .no{color:#fff;background:#914752;border-color:#dd99a4}.pitch{display:block;width:100%;height:auto;background:#0c1d29}.controls{padding:14px}.prompt{min-height:1.5em;margin:0 0 10px;font-weight:750}.aims{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.aims button,.shoot{min-height:48px;padding:7px;border:1px solid #6a7c7c;border-radius:10px;color:var(--ink);background:#233536;font:inherit;font-weight:750;cursor:pointer;touch-action:manipulation}.aims button[aria-pressed=true]{background:var(--lime);color:#102012;border-color:var(--lime)}button:disabled{opacity:.55;cursor:default}button:focus-visible{outline:3px solid #85d9ff;outline-offset:2px}.shoot{display:block;background:var(--lime);color:#102012;border-color:var(--lime);width:100%;margin-top:10px}.meter{position:relative;height:12px;border-radius:8px;background:#455856;overflow:hidden;margin-top:14px}.sweet{position:absolute;left:38%;width:24%;height:100%;background:var(--lime)}.marker{position:absolute;left:50%;width:4px;height:100%;background:#fff;box-shadow:0 0 0 1px #24302e;transform:translateX(-50%)}.hint{margin:7px 0 0;color:var(--muted);font-size:.78rem}.footer{margin:10px 0 0;color:var(--muted);font-size:.82rem}#keeper,#ball,#target{transition:transform .38s cubic-bezier(.2,.65,.45,1)}@media(prefers-reduced-motion:reduce){#keeper,#ball,#target{transition:none}}
+:root{color-scheme:dark;--ink:#f5f7fa;--muted:#b9c5c7;--lime:#dcff6d;--panel:#182526;--line:#344747}*{box-sizing:border-box}body{margin:0;background:#0b1617;color:var(--ink);font:16px/1.45 system-ui,sans-serif}main{width:min(720px,100%);margin:auto;padding:clamp(14px,3vw,36px)}.eyebrow{margin:0;color:var(--lime);letter-spacing:.18em;font-size:.75rem;font-weight:800}h1{margin:.14em 0;font-size:clamp(2.65rem,8vw,4.8rem);line-height:.94;letter-spacing:-.065em}.sub{color:var(--muted);margin:.65em 0 1.25em}.game{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}.scoreboard{padding:12px 14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between}.score{font-weight:800;letter-spacing:.02em;font-variant-numeric:tabular-nums}.small{color:var(--muted);font-size:.82rem}.shots{display:flex;gap:5px;list-style:none;margin:0;padding:0}.shots li{display:grid;place-items:center;border:1px solid #607374;border-radius:50%;width:23px;height:23px;font-size:.75rem;font-weight:800;color:var(--muted)}.shots .goal{color:#102012;background:var(--lime);border-color:var(--lime)}.shots .no{color:#fff;background:#914752;border-color:#dd99a4}.pitch{display:block;width:100%;height:auto;background:#0c1d29}.controls{padding:14px}.prompt{min-height:1.5em;margin:0 0 10px;font-weight:750}.aims{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.aims button,.shoot{min-height:48px;padding:7px;border:1px solid #6a7c7c;border-radius:10px;color:var(--ink);background:#233536;font:inherit;font-weight:750;cursor:pointer;touch-action:manipulation}.aims button[aria-pressed=true]{background:var(--lime);color:#102012;border-color:var(--lime)}button:disabled{opacity:.55;cursor:default}button:focus-visible{outline:3px solid #85d9ff;outline-offset:2px}.shoot{display:block;background:var(--lime);color:#102012;border-color:var(--lime);width:100%;margin-top:10px}.meter{position:relative;height:12px;border-radius:8px;background:#455856;overflow:hidden;margin-top:14px}.sweet{position:absolute;left:38%;width:24%;height:100%;background:var(--lime)}.marker{position:absolute;left:50%;width:4px;height:100%;background:#fff;box-shadow:0 0 0 1px #24302e;transform:translateX(-50%)}.hint{margin:7px 0 0;color:var(--muted);font-size:.78rem}.challenge{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}.challenge p{margin:7px 0}.challenge button{min-height:44px;padding:7px 12px;border:1px solid #6a7c7c;border-radius:10px;background:#233536;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}.challenge input{display:block;width:100%;margin-top:8px;padding:8px;background:#0b1617;color:var(--ink);border:1px solid #6a7c7c;border-radius:8px;font:inherit}.challenge [hidden]{display:none}.footer{margin:10px 0 0;color:var(--muted);font-size:.82rem}#keeper,#ball,#target{transition:transform .38s cubic-bezier(.2,.65,.45,1)}@media(prefers-reduced-motion:reduce){#keeper,#ball,#target{transition:none}}
 </style></head><body><main>
 <header><p class="eyebrow">THE FIVE-KICK CHALLENGE</p><h1>Spot Kick</h1><p class="sub">Five penalties. One keeper. How many can you bury?</p></header>
 <section class="game" aria-label="Penalty shootout game">
@@ -20,7 +20,13 @@
 <div class="meter" aria-hidden="true"><span class="sweet"></span><span class="marker" id="marker"></span></div>
 <p class="hint" id="hint">Stop the power bar in the green. Too much power sends it over.</p>
 <button class="shoot" id="shoot" type="button" aria-describedby="hint">Start run-up</button>
-</div></section><p class="footer">Tap or click to play. Keyboard: ← / → to aim, Space to start and shoot.</p>
+<aside class="challenge" aria-label="Challenge a mate">
+<button id="challenge-new" type="button">New mate challenge</button>
+<p id="challenge-intro" class="small">Play the same five kicks on separate devices. Swap scores when you finish.</p>
+<button id="challenge-copy" type="button" hidden>Copy challenge link</button>
+<label id="challenge-link-label" class="small" hidden>Challenge link<input id="challenge-link" type="url" readonly></label>
+<p id="challenge-status" class="small" role="status"></p>
+</aside></div></section><p class="footer">Tap or click to play. Keyboard: ← / → to aim, Space to start and shoot.</p>
 <noscript><p>This game needs JavaScript turned on.</p></noscript></main>
 <script>
 (() => {
@@ -28,7 +34,27 @@
   const el = id => document.getElementById(id);
   const buttons = [...document.querySelectorAll('[data-aim]')];
   const [score,bestLabel,shots,prompt,marker,shoot,keeper,ball,target] = ['score','best','shots','prompt','marker','shoot','keeper','ball','target'].map(el);
-  const sides = ['left','centre','right'];
+  const newChallenge = el('challenge-new'), copyChallenge = el('challenge-copy'), challengeNotice = el('challenge-status');
+  const challengeLinkLabel = el('challenge-link-label'), challengeLink = el('challenge-link');
+  const parseSeed = () => {
+    const m = /^#challenge=([0-9a-f]{8})$/i.exec(location.hash);
+    return m ? Number.parseInt(m[1],16) : null;
+  };
+  let seed = parseSeed();
+  function kickRandom(kick, salt){
+    if(seed === null) return Math.random();
+    let x = (seed ^ Math.imul(kick+1, 0x9e3779b9) ^ Math.imul(salt+1, 0x85ebca6b)) >>> 0;
+    x = Math.imul(x ^ x >>> 16, 0x21f0aaad);
+    x = Math.imul(x ^ x >>> 15, 0x735a2d97);
+    return ((x ^ x >>> 15) >>> 0) / 0x100000000;
+  }
+  function showChallenge(){
+    const active = seed !== null;
+    copyChallenge.hidden = !active; challengeLinkLabel.hidden = !active;
+    challengeLink.value = active ? location.href : '';
+    el('challenge-intro').textContent = active ? 'Mate challenge on. Share this link for the same keeper. Scores are not sent automatically.' : 'Play the same five kicks on separate devices. Swap scores when you finish.';
+    newChallenge.textContent = active ? 'Create a different challenge' : 'New mate challenge';
+  }
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const bestKey = 'spot-kick-best-v1';
   let best = 0;
@@ -66,12 +92,12 @@
   function meterTick(now){if(stage!=='power')return;marker.style.left=`${Math.max(0,powerAt(now))*100}%`;frame=requestAnimationFrame(meterTick);}
   function takeShot(p){
     stage='result'; setButtons(true); cancelAnimationFrame(frame); marker.style.left=`${p*100}%`;
-    const dive = Math.floor(Math.random()*3);
+    const dive = Math.floor(kickRandom(results.length, 0)*3);
     const wellTimed = p>=.38 && p<=.62;
     let outcome = 'Goal';
     if(p>.87) outcome='Over the bar';
-    else if(p<.15 || (aim===dive && !(wellTimed && aim!==1 && Math.random()<.35))) outcome='Saved';
-    else if(!wellTimed && Math.random()<.45) outcome='Saved';
+    else if(p<.15 || (aim===dive && !(wellTimed && aim!==1 && kickRandom(results.length, 1)<.35))) outcome='Saved';
+    else if(!wellTimed && kickRandom(results.length, 2)<.45) outcome='Saved';
     results.push(outcome);
     if(outcome==='Goal')goals++;
     show(keeper,((outcome==='Saved'?aim:dive)-1)*123,-6);
@@ -81,6 +107,7 @@
       stage='finished';
       prompt.textContent=`${outcome}! Full time: ${goals} out of 5${goals===5?' — perfect round.':'.'}`;
       shoot.textContent='Play again';
+      if(seed !== null) challengeNotice.textContent = `Challenge score: ${goals}/5. Tell your mate what you got!`;
     }else{
       prompt.textContent=`${outcome}! Kick ${results.length} of 5.`;
       shoot.textContent='Next kick';
@@ -94,7 +121,7 @@
       shoot.textContent='Shoot now';prompt.textContent='Hit shoot when the marker reaches green.';
     }else if(stage==='power'){takeShot(powerAt(performance.now()));}
     else if(stage==='result'){resetRound();}
-    else if(stage==='finished'){results=[];goals=0;drawBoard();resetRound();}
+    else if(stage==='finished'){restartGame();}
   }
   buttons.forEach((button,i)=>button.addEventListener('click',()=>choose(i)));
   shoot.addEventListener('click',action);
@@ -104,6 +131,19 @@
       if(stage==='ready'||stage==='power'){e.preventDefault();choose(Math.min(2,Math.max(0,aim+(e.key==='ArrowLeft'?-1:1))));}
     }else if(e.code==='Space'&&e.target.tagName!=='BUTTON'){e.preventDefault();action();}
   });
-  drawBoard();resetRound();
+  function restartGame(){results=[];goals=0;challengeNotice.textContent='';drawBoard();resetRound();}
+  window.addEventListener('hashchange',()=>{seed=parseSeed();showChallenge();restartGame();});
+  newChallenge.addEventListener('click',()=>{
+    if (location.protocol !== 'https:' && location.protocol !== 'http:') {
+      challengeNotice.textContent='Open the hosted Spot Kick website to make a shareable challenge link.'; return;
+    }
+    const next = crypto.getRandomValues(new Uint32Array(1))[0];
+    location.hash = `challenge=${((next===seed ? next^1 : next)>>>0).toString(16).padStart(8,'0')}`;
+  });
+  copyChallenge.addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText(challengeLink.value);challengeNotice.textContent='Link copied. Send it to your mate.';}
+    catch(_){challengeLink.focus();challengeLink.select();challengeNotice.textContent='Copy the selected link and send it to your mate.';}
+  });
+  showChallenge();drawBoard();resetRound();
 })();
 </script></body></html>
